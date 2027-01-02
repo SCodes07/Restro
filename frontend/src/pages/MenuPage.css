@@ -1,0 +1,268 @@
+.menu-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f7f5f1;
+  color: #292521;
+  font-family: 'Hanken Grotesk', system-ui, sans-serif;
+}
+
+.menu-page button,
+.menu-page input {
+  font: inherit;
+}
+
+.menu-page button:not(:disabled) {
+  cursor: pointer;
+}
+
+.menu-page :focus-visible {
+  outline: 3px solid #a64926;
+  outline-offset: 2px;
+}
+
+.menu-page h1,
+.menu-page h2,
+.brand strong {
+  font-family: 'Outfit', system-ui, sans-serif;
+  margin: 0;
+}
+
+.price,
+.table-number,
+.menu-title span {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.menu-header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: #fff;
+  border-bottom: 1px solid #eee9e2;
+}
+
+.menu-bar,
+.menu-content,
+.cart-summary {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.menu-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-mark {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 6px;
+  background: #e98957;
+  font-weight: 700;
+}
+
+.brand strong,
+.table-number {
+  display: block;
+}
+
+.table-number {
+  font-size: 12px;
+  color: #60574e;
+}
+
+.header-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.header-actions button {
+  min-height: 44px;
+  padding: 0 14px;
+  border: 1px solid #e1dad1;
+  border-radius: 8px;
+  background: #f7f5f1;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.header-actions button:disabled {
+  color: #74695e;
+}
+
+.menu-content {
+  flex: 1;
+  padding: 20px 16px;
+}
+
+.menu-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.menu-title h1 {
+  font-size: 24px;
+}
+
+.menu-title span {
+  font-size: 12px;
+  color: #60574e;
+  white-space: nowrap;
+}
+
+.search {
+  width: 100%;
+  margin: 14px 0 12px;
+  padding: 12px 14px;
+  border: 1px solid #e1dad1;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.categories {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding: 3px;
+  margin-bottom: 14px;
+}
+
+.chip {
+  min-height: 40px;
+  padding: 0 12px;
+  border: 1px solid #e1dad1;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.chip.active {
+  background: #e98957;
+  border-color: #e98957;
+}
+
+.dish-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 14px;
+  align-items: start;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr));
+}
+
+.dish {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  background: #fff;
+  border: 1px solid #e1dad1;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.dish img {
+  width: 98px;
+  height: 98px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.dish.featured {
+  flex-direction: column;
+  padding: 0;
+  gap: 0;
+}
+
+.dish.featured img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 1;
+  border-radius: 0;
+}
+
+.dish.featured .dish-body {
+  padding: 12px;
+}
+
+.dish-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dish-heading,
+.dish-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.dish-heading h2 {
+  font-size: 16px;
+}
+
+.dish p {
+  margin: 0;
+  font-size: 13px;
+  color: #60574e;
+}
+
+.dish-footer {
+  margin-top: auto;
+  align-items: center;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: #60574e;
+}
+
+.add {
+  margin-left: auto;
+  min-height: 40px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 8px;
+  background: #e98957;
+  color: #292521;
+  font-weight: 600;
+}
+
+.empty {
+  text-align: center;
+  color: #60574e;
+}
+
+.cart-dock {
+  position: sticky;
+  bottom: 0;
+  padding: 12px 16px;
+  background: #fff;
+  border-top: 1px solid #eee9e2;
+}
+
+.cart-summary {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 16px;
+  border-radius: 8px;
+  background: #e98957;
+  font-weight: 600;
+}

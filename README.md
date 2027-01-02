@@ -34,4 +34,4 @@ Start the frontend in a second terminal:
 npm run frontend
 ```
 
-Open `http://localhost:5173`. The page should report that the Resto backend is running.
+Open `http://localhost:5173`. The customer menu page should appear (add `?table=5` to change the table number). To check the backend, open `http://localhost:5001/api/health`.

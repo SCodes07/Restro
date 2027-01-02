@@ -1,5 +1,33 @@
+# Dependencies
 node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
+
+# Build files
 dist/
+build/
+
+# Logs
 *.log
+npm-debug.log*
+
+# Operating system
 .DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Test and coverage
+coverage/
+
+# Temporary files
+*.tmp
+
+# Local AI assistant notes
+CLAUDE.md
